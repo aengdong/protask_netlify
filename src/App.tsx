@@ -9,6 +9,7 @@ import DialogHost from './components/DialogHost'
 import TodayPage from './pages/Today'
 import WeekPage from './pages/Week'
 import InboxPage from './pages/Inbox'
+import CompletedPage from './pages/Completed'
 import UpcomingPage from './pages/Upcoming'
 import CalendarPage from './pages/Calendar'
 import WorkspacePage from './pages/Workspace'
@@ -71,6 +72,7 @@ export default function App() {
               <Routes>
                 <Route path="/" element={<TodayPage />} />
                 <Route path="/inbox" element={<InboxPage />} />
+                <Route path="/completed" element={<CompletedPage />} />
                 <Route path="/upcoming" element={<UpcomingPage />} />
                 <Route path="/week" element={<WeekPage />} />
                 <Route path="/scheduled" element={<Navigate to="/upcoming" replace />} />
@@ -120,7 +122,7 @@ function Flash() {
 }
 
 const STATIC_TITLES: Record<string, string> = {
-  '/': 'Today', '/inbox': 'Inbox', '/upcoming': 'Upcoming', '/someday': 'Someday',
+  '/': 'Today', '/inbox': 'Inbox', '/completed': '완료한 태스크', '/upcoming': 'Upcoming', '/someday': 'Someday',
   '/calendar': 'Calendar', '/week': 'This Week', '/workspaces': '프로젝트', '/settings': '설정', '/guide': '설명서',
 }
 
